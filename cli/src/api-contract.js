@@ -1,4 +1,4 @@
-export const CLIENT_VERSION = "0.2.0";
+export const CLIENT_VERSION = "0.2.1";
 export const SUPPORTED_API_VERSION = "1";
 export const CLIENT_VERSION_HEADER = "X-Deployka-Client-Version";
 export const API_VERSION_HEADER = "X-Deployka-CLI-API";

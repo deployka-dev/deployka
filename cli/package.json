@@ -1,6 +1,6 @@
 {
   "name": "deployka",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Deploy projects to Deployka from your terminal",
   "type": "module",
   "bin": {
