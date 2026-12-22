@@ -1,0 +1,1 @@
+{"name":"nuxt-app","version":"1.0.0","scripts":{"build":"nuxt build","start":"node .output/server/index.mjs"},"dependencies":{"nuxt":"^3.13.2"}}

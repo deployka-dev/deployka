@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.deployka-dev/deployka-mcp",
+  "description": "Deploy a project to Deployka from Claude Code, Cursor, or Codex with explicit upload confirmation.",
+  "version": "0.2.3",
+  "websiteUrl": "https://deployka.dev/en/deploy-from-ai-agent",
+  "repository": {
+    "url": "https://github.com/deployka-dev/deployka",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "deployka-mcp",
+      "version": "0.2.3",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
