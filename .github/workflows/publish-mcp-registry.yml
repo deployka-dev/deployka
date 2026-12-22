@@ -1,0 +1,33 @@
+name: Publish to the MCP Registry
+
+# Run by hand after the matching deployka-mcp version is on npm.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write # proves the organization to the registry, no stored secret
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: mcp
+    env:
+      PUBLISHER_VERSION: v1.8.24
+      PUBLISHER_SHA256: 6755b59d59dd0504b130b5d77bbbd7f21ba00f403d6cad035d478b64548a5bad
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Download mcp-publisher
+        run: |
+          set -euo pipefail
+          curl -fsSL -o /tmp/publisher.tar.gz "https://github.com/modelcontextprotocol/registry/releases/download/${PUBLISHER_VERSION}/mcp-publisher_linux_amd64.tar.gz"
+          echo "${PUBLISHER_SHA256}  /tmp/publisher.tar.gz" | sha256sum -c -
+          tar xzf /tmp/publisher.tar.gz -C /tmp mcp-publisher
+      - run: /tmp/mcp-publisher validate
+      - run: /tmp/mcp-publisher login github-oidc
+      - run: /tmp/mcp-publisher publish
