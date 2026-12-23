@@ -82,6 +82,7 @@ upstream repositories or images are not included.
 | Discord Bot | `discord-bot` | Python / discord.py | `DISCORD_TOKEN` |
 | Discord Bot (C#) | `discord-bot-cs` | C# / Discord.Net | `DISCORD_TOKEN` |
 | Discord Bot (JavaScript) | `discord-bot-js` | Node.js / discord.js | `DISCORD_TOKEN` |
+| WhatsApp Bot | `whatsapp-bot` | Node.js / Baileys | — |
 | ASP.NET API | `dotnet-api` | C# / .NET 8 | `PORT` |
 | ASP.NET Web App | `dotnet-web` | C# / ASP.NET | `PORT` |
 | Express API | `express` | Node.js / Express | `PORT` |
