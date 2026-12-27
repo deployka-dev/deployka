@@ -35,3 +35,9 @@ MCP-сервер использует тот же вход CLI. Пример к�
 Шаблоны лежат в [`templates/`](templates/), таблица шаблонов — в
 [README.md](README.md). Документация: [deployka.dev/ru/docs](https://deployka.dev/ru/docs).
 Сайт: [deployka.dev](https://deployka.dev). Лицензия MIT.
+
+## Карточка в Glama
+
+[![deployka-mcp MCP server](https://glama.ai/mcp/servers/deployka-dev/deployka/badges/score.svg)](https://glama.ai/mcp/servers/deployka-dev/deployka)
+
+[Карточка deployka-mcp в Glama](https://glama.ai/mcp/servers/deployka-dev/deployka): список инструментов и оценка качества. Проверить сервер можно через [MCP Inspector](https://glama.ai/mcp/inspector).

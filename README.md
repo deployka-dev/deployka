@@ -66,6 +66,12 @@ status before another upload. See [`mcp/README.md`](mcp/README.md) for details,
 including the current POSIX storage requirement for the pending-operation
 journal.
 
+## Glama listing
+
+[![deployka-mcp MCP server](https://glama.ai/mcp/servers/deployka-dev/deployka/badges/score.svg)](https://glama.ai/mcp/servers/deployka-dev/deployka)
+
+The [Glama listing of deployka-mcp](https://glama.ai/mcp/servers/deployka-dev/deployka) shows the server's tools and quality score. You can try the server with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Templates
 
 Every folder under [`templates/`](templates/) is a starter project generated
